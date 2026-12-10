@@ -12,3 +12,5 @@
 
 * [Лабораторна робота №4](./lab-04/README.md) — Створення та керування потоками POSIX Threads (`gcc -Wall -Wextra -pedantic -pthread -o threads_demo threads_demo.c`, `gcc -Wall -Wextra -pedantic -pthread -o sum_array sum_array.c`)
 
+* [Лабораторна робота №5](./lab-05/README.md) — Моделювання алгоритмів планування процесора (`gcc -Wall -Wextra -pedantic -o scheduler_sim scheduler_sim.c`)
+
