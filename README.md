@@ -9,3 +9,6 @@
 * [Лабораторна робота №2](./lab-02/README.md) — Системні виклики ядра Linux для роботи з файловими дескрипторами (`gcc -Wall -Wextra -pedantic -o fd_demo fd_demo.c`, `gcc -Wall -Wextra -pedantic -o copy_file copy_file.c`)
 
 * [Лабораторна робота №3](./lab-03/README.md) — Керування життєвим циклом процесів у C/Linux (`gcc -Wall -Wextra -pedantic -o process_demo process_demo.c`, `gcc -Wall -Wextra -pedantic -o worker_children worker_children.c`)
+
+* [Лабораторна робота №4](./lab-04/README.md) — Створення та керування потоками POSIX Threads (`gcc -Wall -Wextra -pedantic -pthread -o threads_demo threads_demo.c`, `gcc -Wall -Wextra -pedantic -pthread -o sum_array sum_array.c`)
+
