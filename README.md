@@ -14,3 +14,4 @@
 
 * [Лабораторна робота №5](./lab-05/README.md) — Моделювання алгоритмів планування процесора (`gcc -Wall -Wextra -pedantic -o scheduler_sim scheduler_sim.c`)
 
+* [Лабораторна робота №6](./lab-06/README.md) — Синхронізація потоків м'ютексами та семафорами (`gcc -Wall -Wextra -pedantic -pthread -o race_demo race_demo.c`, `gcc -Wall -Wextra -pedantic -pthread -o race_fixed race_fixed.c`, `gcc -Wall -Wextra -pedantic -pthread -o semaphore_demo semaphore_demo.c`)
